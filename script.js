@@ -26,14 +26,28 @@
     setInterval(() => { f = (f + 1) % frames.length; $$('.wisp-frame').forEach(img => img.src = frames[f]); }, 180);
   }
 
-  /* ---------- lecteur du trailer ---------- */
-  const video = $('#trailer'), player = $('#player');
-  $('#playBtn').addEventListener('click', () => {
-    video.controls = true;
-    video.play();
-    player.classList.add('playing');
+  /* ---------- lecteurs vidéo (tous les trailers) ---------- */
+  const players = $$('[data-player]');
+  players.forEach(player => {
+    const video = $('video', player);
+    const playBtn = $('.player__play', player);
+    if (!video || !playBtn) return;
+    playBtn.addEventListener('click', () => {
+      players.forEach(other => {
+        if (other === player) return;
+        const ov = $('video', other);
+        if (ov && !ov.paused) ov.pause();
+      });
+      video.controls = true;
+      video.play();
+      player.classList.add('playing');
+    });
+    video.addEventListener('ended', () => {
+      player.classList.remove('playing');
+      video.controls = false;
+      video.load();
+    });
   });
-  video.addEventListener('ended', () => { player.classList.remove('playing'); video.controls = false; video.load(); });
 
   /* ---------- menu mobile ---------- */
   const header = $('#header');
@@ -142,13 +156,16 @@
       el.addEventListener('pointerenter', () => cur.classList.add('link'));
       el.addEventListener('pointerleave', () => cur.classList.remove('link'));
     });
-    const pb = $('#playBtn');
-    pb.addEventListener('pointerenter', () => { lab.textContent = 'Lecture'; cur.classList.add('big'); });
-    pb.addEventListener('pointerleave', () => cur.classList.remove('big'));
-    pb.addEventListener('click', () => cur.classList.remove('big'));
-    // sur la vidéo en lecture : on rend le vrai curseur pour les contrôles
-    video.addEventListener('pointerenter', () => { cur.classList.add('off'); video.style.cursor = 'auto'; });
-    video.addEventListener('pointerleave', () => { cur.classList.remove('off'); });
+    $$('.player__play').forEach(pb => {
+      pb.addEventListener('pointerenter', () => { lab.textContent = 'Lecture'; cur.classList.add('big'); });
+      pb.addEventListener('pointerleave', () => cur.classList.remove('big'));
+      pb.addEventListener('click', () => cur.classList.remove('big'));
+    });
+    // sur une vidéo en lecture : on rend le vrai curseur pour les contrôles
+    $$('[data-player] video').forEach(v => {
+      v.addEventListener('pointerenter', () => { cur.classList.add('off'); v.style.cursor = 'auto'; });
+      v.addEventListener('pointerleave', () => { cur.classList.remove('off'); });
+    });
 
     /* ---------- accueil : flamme bleue (particules) à la place du curseur ---------- */
     const hero = $('.hero'), fly = $('#wispFly'), face = $('#wispFace');

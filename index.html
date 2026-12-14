@@ -1,453 +1,612 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lumen Studio — Dossier de presse 2026</title>
-  <meta name="description" content="Lumen Studio conçoit des jeux et des expériences interactives pour les salons d’art numérique et les expositions. Studio indépendant basé à Vélizy.">
+  <meta name="description"
+    content="Lumen Studio crée des jeux vidéo pour plateformes comme Steam, mais aussi des expériences interactives adaptées aux salons et expositions. Studio indépendant basé à Vélizy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="cursor" id="cursor" aria-hidden="true">
-  <span class="cursor__label" id="cursorLabel"></span>
-</div>
-
-<!-- ================= HEADER ================= -->
-<header class="header" id="header">
-  <a href="#top" class="tag">
-    <img class="tag__logo" src="assets/logo.svg" alt="Lumen Studio">
-    <span class="tag__sub">Indépendant<br>Vélizy · Est. 2026</span>
-  </a>
-  <nav class="menu" id="menu" aria-label="Sommaire">
-    <a href="#presentation">Présentation</a>
-    <a href="#equipe">Équipe</a>
-    <a href="#projet">Projet</a>
-    <a href="#realisations">Réalisations</a>
-    <a href="#savoir-faire">Savoir-faire</a>
-    <a href="#contact" class="menu__cta">Contact presse</a>
-  </nav>
-  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
-</header>
-
-<main id="top">
-
-  <!-- ================= HERO : décor du jeu en parallaxe ================= -->
-  <section class="hero" id="hero">
-    <div class="scene" id="heroScene" aria-hidden="true">
-      <img class="lyr" data-depth="0.06" src="assets/layers/sanctuary/sky.webp" alt="">
-      <img class="lyr" data-depth="0.18" src="assets/layers/sanctuary/ridges.webp" alt="">
-      <div class="scene__fog"></div>
-      <img class="lyr" data-depth="0.36" src="assets/layers/sanctuary/arches.webp" alt="">
-      <div class="wisp" data-depth="0.45"><div class="wisp__fly" id="wispFly"><div class="wisp__face" id="wispFace"><img src="assets/sprites/wisp_Idle_0.webp" alt="" class="wisp-frame"></div></div></div>
-      <img class="lyr lyr--fore" data-depth="0.7" src="assets/layers/sanctuary/fore.webp" alt="">
-    </div>
-    <div class="hero__shade" aria-hidden="true"></div>
-
-    <div class="hero__inner">
-      <h1 class="hero__title">
-        <span class="hl"><span class="hl__in">Un studio,</span></span>
-        <span class="hl"><span class="hl__in">plusieurs</span></span>
-        <span class="hl"><span class="hl__in hl__gold">mondes.</span></span>
-      </h1>
-      <div class="hero__slabs" data-hero>
-        <span class="slab"><span>Jeux & installations</span></span>
-        <span class="slab slab--dark"><span>Expériences à vivre</span></span>
-      </div>
-    </div>
-
-    <div class="hero__meta" data-hero>
-      <span>Fondé en 2026</span><span>Vélizy, France</span><span>2D · 3D · VR</span>
-    </div>
-  </section>
-
-  <!-- ================= INTRODUCTION ================= -->
-  <section class="manifest torn" id="manifeste">
-    <div class="wrap">
-      <p class="label">Introduction</p>
-      <p class="manifest__text" data-fade>
-        Nous sommes Lumen Studio, un petit studio indépendant qui crée des jeux et les imagine aussi hors de l’écran. Pour un salon d’art numérique ou une exposition, nous transformons un jeu en expérience à vivre : un univers, une manière de jouer, un espace à parcourir.
-      </p>
-      <div class="manifest__slabs">
-        <span class="slab slab--xl" data-slab><span>De l'intention visuelle</span></span>
-        <span class="slab slab--xl slab--dark" data-slab><span>à l'expérience jouable</span></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SOL DU JEU (transition) ================= -->
-  <div class="groundline" aria-hidden="true">
-    <div class="ground">
-      <img class="ground__l ground__l--back" data-drift="-1.5" src="assets/layers/ground/cave.webp" alt="">
-      <img class="ground__l ground__l--mid" data-drift="-3" src="assets/layers/ground/sanctuary.webp" alt="">
-      <img class="ground__l ground__l--front" data-drift="-5" src="assets/layers/ground/village.webp" alt="">
-    </div>
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__label" id="cursorLabel"></span>
   </div>
 
-  <!-- ================= 01 PRÉSENTATION ================= -->
-  <section class="pres" id="presentation">
-    <div class="wrap pres__grid">
-      <div class="pres__text">
-        <p class="label">01 — Présentation</p>
-        <h2 class="display" data-split>Un studio,<br>plusieurs mondes.</h2>
-        <p data-fade>Basé à Vélizy et fondé en 2026, <strong>Lumen Studio</strong> réunit quatre personnes aux compétences variées. Nous concevons des jeux de différents genres et formats, de la première idée jusqu’à leur réalisation : game design, direction artistique, création visuelle, son et développement.</p>
-        <p data-fade>Nous travaillons en 2D, en 3D et en réalité virtuelle. Mais le format n’est qu’un point de départ. Notre terrain de jeu, c’est aussi le lieu où l’expérience prend place : nous cherchons comment faire sortir le jeu de son cadre habituel pour l’adapter à une exposition, à une scénographie et à la présence du public.</p>
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <a href="#top" class="tag">
+      <img class="tag__logo" src="assets/logo.svg" alt="Lumen Studio">
+      <span class="tag__sub">Indépendant<br>Vélizy · Est. 2026</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Sommaire">
+      <a href="#presentation">Présentation</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#projet">Projet</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#savoir-faire">Savoir-faire</a>
+      <a href="#contact" class="menu__cta">Contact presse</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO : décor du jeu en parallaxe ================= -->
+    <section class="hero" id="hero">
+      <div class="scene" id="heroScene" aria-hidden="true">
+        <img class="lyr" data-depth="0.06" src="assets/layers/sanctuary/sky.webp" alt="">
+        <img class="lyr" data-depth="0.18" src="assets/layers/sanctuary/ridges.webp" alt="">
+        <div class="scene__fog"></div>
+        <img class="lyr" data-depth="0.36" src="assets/layers/sanctuary/arches.webp" alt="">
+        <div class="wisp" data-depth="0.45">
+          <div class="wisp__fly" id="wispFly">
+            <div class="wisp__face" id="wispFace"><img src="assets/sprites/wisp_Idle_0.webp" alt="" class="wisp-frame">
+            </div>
+          </div>
+        </div>
+        <img class="lyr lyr--fore" data-depth="0.7" src="assets/layers/sanctuary/fore.webp" alt="">
       </div>
-      <div class="pres__media">
-        <figure class="shot shot--a" data-reveal><img src="assets/img/world-forest.jpg" alt="Décor de forêt du jeu de plateforme 2D en préparation"><figcaption>Projet en cours — 2D</figcaption></figure>
-        <figure class="shot shot--b" data-reveal data-speed="-10"><img src="assets/img/mp-15.jpg" alt="Capture de Midnight Protocol, expérience VR du studio"><figcaption>Midnight Protocol — VR</figcaption></figure>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <h1 class="hero__title">
+          <span class="hl"><span class="hl__in">Un studio,</span></span>
+          <span class="hl"><span class="hl__in">plusieurs</span></span>
+          <span class="hl"><span class="hl__in hl__gold">mondes.</span></span>
+        </h1>
+        <div class="hero__slabs" data-hero>
+          <span class="slab"><span>Jeux & installations</span></span>
+          <span class="slab slab--dark"><span>Expériences à vivre</span></span>
+        </div>
+      </div>
+
+      <div class="hero__meta" data-hero>
+        <span>Fondé en 2026</span><span>Vélizy, France</span><span>2D · 3D · VR</span>
+      </div>
+    </section>
+
+    <!-- ================= INTRODUCTION ================= -->
+    <section class="manifest torn" id="manifeste">
+      <div class="wrap">
+        <p class="label">Introduction</p>
+        <p class="manifest__text" data-fade>
+          Nous sommes Lumen Studio, un studio indépendant. Nous créons des jeux accessibles, pensés pour des plateformes
+          comme Steam, mais nous aimons aussi les sortir de leur cadre habituel pour les adapter à des salons ou des
+          expositions.
+        </p>
+        <div class="manifest__slabs">
+          <span class="slab slab--xl" data-slab><span>De l'intention visuelle</span></span>
+          <span class="slab slab--xl slab--dark" data-slab><span>à l'expérience jouable</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOL DU JEU (transition) ================= -->
+    <div class="groundline" aria-hidden="true">
+      <div class="ground">
+        <img class="ground__l ground__l--back" data-drift="-1.5" src="assets/layers/ground/cave.webp" alt="">
+        <img class="ground__l ground__l--mid" data-drift="-3" src="assets/layers/ground/sanctuary.webp" alt="">
+        <img class="ground__l ground__l--front" data-drift="-5" src="assets/layers/ground/village.webp" alt="">
       </div>
     </div>
 
-    <div class="wrap approach">
-      <div>
-        <p class="label">L'approche Lumen</p>
-        <p class="approach__big" data-fade>Nous partons du jeu, puis nous nous demandons comment le faire exister dans un lieu. Comment le public entre-t-il dans l’expérience ? Que voit-il, que manipule-t-il, que partage-t-il avec les autres visiteurs ?</p>
+    <!-- ================= 01 PRÉSENTATION ================= -->
+    <section class="pres" id="presentation">
+      <div class="wrap pres__grid">
+        <div class="pres__text">
+          <p class="label">01 — Présentation</p>
+          <h2 class="display" data-split>Un studio,<br>plusieurs mondes.</h2>
+          <p data-fade>Basé à Vélizy et fondé en 2026, <strong>Lumen Studio</strong> réunit quatre personnes aux
+            compétences variées. Nous concevons des jeux de différents genres et formats, de la première idée jusqu’à
+            leur réalisation : game design, direction artistique, création visuelle, son et développement.</p>
+          <p data-fade>Nous travaillons en 2D, en 3D et en réalité virtuelle. Nos jeux sont d’abord pensés pour être
+            joués simplement chez soi, sur des plateformes traditionnelles comme Steam. En parallèle, nous aimons
+            beaucoup les adapter pour des salons, des événements ou des expositions, en réfléchissant à la scénographie
+            et à la rencontre avec le public.</p>
+        </div>
+        <div class="pres__media">
+          <figure class="shot shot--a" data-reveal><img src="assets/img/world-forest.jpg"
+              alt="Décor de forêt du jeu de plateforme 2D en préparation">
+            <figcaption>Projet en cours — 2D</figcaption>
+          </figure>
+          <figure class="shot shot--b" data-reveal data-speed="-10"><img src="assets/img/mp-15.jpg"
+              alt="Capture de Midnight Protocol, expérience VR du studio">
+            <figcaption>Midnight Protocol — VR</figcaption>
+          </figure>
+        </div>
       </div>
-      <div data-fade>
-        <p class="muted">Des influences, pas une recette</p>
-        <ul class="inspi">
-          <li>Rain World</li>
-          <li>Hollow Knight</li>
-          <li>Ori</li>
-        </ul>
-        <p class="muted small">Nous aimons les jeux qui ont une vraie personnalité et qui font confiance à la curiosité du joueur. Ces références nous inspirent.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- ================= CHIFFRES ================= -->
-  <section class="stats" id="chiffres">
-    <div class="wrap">
-      <p class="label">En quelques chiffres</p>
-      <div class="stats__grid">
-        <div class="stat"><span class="stat__v" data-count="4">4</span><span class="stat__l">membres dans l'équipe</span></div>
-        <div class="stat"><span class="stat__v" data-count="2026" data-from="2000">2026</span><span class="stat__l">année de création</span></div>
-        <div class="stat"><span class="stat__v stat__v--txt">Vélizy</span><span class="stat__l">lieu d'implantation</span></div>
-        <div class="stat"><span class="stat__v stat__v--txt">2D · 3D · VR</span><span class="stat__l">formats de création</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= RAISON D'ÊTRE ================= -->
-  <section class="purpose" id="raison">
-    <div class="wrap purpose__in">
-      <p class="label">Notre raison d'être</p>
-      <p class="purpose__lead" data-fade>Créer des jeux qui donnent envie de jouer, puis des expériences qui donnent envie de rester, de regarder et de prendre part.</p>
-      <p class="muted purpose__sub" data-fade>Pour nous, un jeu ne s’arrête pas à ses mécaniques. Son ambiance, son rythme, les gestes qu’il demande et la façon dont il s’inscrit dans un espace comptent tout autant. En exposition, le visiteur ne vient pas forcément pour « finir » un jeu : il vient le découvrir, l’essayer, parfois regarder quelqu’un d’autre y jouer.</p>
-      <blockquote class="motto" data-fade>
-        <p>« Un jeu peut être sur écran. Nous aimons aussi lui trouver une place dans le monde réel. »</p>
-        <cite>Notre manière de voir les choses</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <!-- ================= 02 ÉQUIPE ================= -->
-  <section class="team" id="equipe">
-    <div class="wrap">
-      <div class="sec-head sec-head--row">
+      <div class="wrap approach">
         <div>
-          <p class="label">02 — L'équipe</p>
-          <h2 class="display" data-split>Quatre regards,<br>une même exigence.</h2>
+          <p class="label">L'approche Lumen</p>
+          <p class="approach__big" data-fade>Nous partons toujours d’un jeu qui fonctionne bien seul, manette ou clavier
+            en main, puis nous aimons voir comment le faire exister dans un lieu. Comment le public entre-t-il dans
+            l’expérience ? Que voit-il, que manipule-t-il, que partage-t-il sur place avec les autres visiteurs ?</p>
         </div>
-        <p class="muted" data-fade>À quatre, nous passons de l’idée au prototype, puis du prototype à l’expérience. Les échanges sont directs : le game design, l’image, le son et le développement avancent ensemble, plutôt que chacun dans son coin.</p>
-      </div>
-    </div>
-
-    <div class="crew">
-      <article class="mate">
-        <div class="mate__photo"><span class="mate__init">GM</span><span class="mate__todo">Photo à venir</span></div>
-        <div class="mate__info">
-          <span class="slab"><span>Guewenn Mennegaut</span></span>
-          <p>Direction technique &amp; développement</p>
-          <span class="mate__badge">Contact presse</span>
-        </div>
-      </article>
-      <article class="mate">
-        <div class="mate__photo"><span class="mate__init">QM</span><span class="mate__todo">Photo à venir</span></div>
-        <div class="mate__info">
-          <span class="slab"><span>Quentin Moreno</span></span>
-          <p>Direction technique &amp; développement</p>
-        </div>
-      </article>
-      <article class="mate">
-        <div class="mate__photo"><span class="mate__init">DM</span><span class="mate__todo">Photo à venir</span></div>
-        <div class="mate__info">
-          <span class="slab"><span>Dorian Martin</span></span>
-          <p>Production sonore &amp; design UI</p>
-        </div>
-      </article>
-      <article class="mate">
-        <div class="mate__photo"><span class="mate__init">BN</span><span class="mate__todo">Photo à venir</span></div>
-        <div class="mate__info">
-          <span class="slab"><span>Baginda Nasution</span></span>
-          <p>Game design &amp; conception des mécaniques</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="wrap adapt">
-      <div class="adapt__title">
-        <span class="slab slab--xl" data-slab><span>Une équipe</span></span>
-        <span class="slab slab--xl slab--dark" data-slab><span>adaptable</span></span>
-      </div>
-      <div data-fade>
-        <p>Nous ne cherchons pas à refaire le même jeu à chaque projet. Selon l’univers et le lieu de présentation, nous faisons évoluer les outils, les méthodes et la façon de travailler. Un jeu 2D intimiste ne se pense pas comme un duel en VR ou une expérience destinée à être découverte au milieu d’une exposition.</p>
-        <p class="muted">Notre petite équipe nous permet de garder un lien concret entre ce que l’on imagine, ce que l’on fabrique et ce que le public va réellement vivre.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PRINCIPES ================= -->
-  <section class="principles torn" id="principes">
-    <div class="wrap">
-      <p class="label">Nos principes</p>
-      <ol class="pr-list">
-        <li class="pr"><span class="pr__n">I</span><h3 class="pr__t">Identité</h3><p>Donner à chaque projet sa personnalité, de l’univers graphique au son, sans lui appliquer une identité toute faite.</p></li>
-        <li class="pr"><span class="pr__n">II</span><h3 class="pr__t">Fluidité</h3><p>Penser les gestes et les interactions : le jeu doit être agréable à prendre en main et évident à découvrir, même dans un contexte d’exposition.</p></li>
-        <li class="pr"><span class="pr__n">III</span><h3 class="pr__t">Curiosité</h3><p>Passer d’un genre à l’autre, de la 2D à la 3D ou à la VR, et rester curieux des possibilités offertes par chaque format.</p></li>
-        <li class="pr"><span class="pr__n">IV</span><h3 class="pr__t">Cohérence</h3><p>Faire en sorte que le jeu, le dispositif de présentation et le lieu racontent la même chose.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ================= 03 PROJET EN COURS ================= -->
-  <section class="project torn" id="projet">
-    <div class="wrap">
-      <div class="sec-head sec-head--row">
-        <div>
-          <p class="label">03 — Projet en cours</p>
-          <h2 class="display" data-split>Un nouveau monde<br>en préparation.</h2>
-        </div>
-        <p class="muted" data-fade>Nous développons actuellement un jeu de plateforme en 2D, coloré et vivant, où le plaisir vient autant du mouvement que de la découverte. Comme les autres projets du studio, il est aussi pensé pour rencontrer son public dans un lieu : être lancé, essayé et partagé pendant un événement ou une exposition.</p>
-      </div>
-    </div>
-
-    <!-- fenêtre de jeu en parallaxe -->
-    <div class="wrap">
-      <div class="window" id="villageScene">
-        <img class="lyr" data-depth="0.05" src="assets/layers/village/sky.webp" alt="">
-        <img class="lyr" data-depth="0.2" src="assets/layers/village/cliff.webp" alt="Décor du jeu en préparation : village de falaise sous la lune">
-        <img class="prop prop--dock" data-depth="0.35" src="assets/layers/village/dock.webp" alt="">
-        <img class="prop prop--lantern" data-depth="0.35" src="assets/layers/village/lantern.webp" alt="">
-        <div class="wisp wisp--small" data-depth="0.35"><img src="assets/sprites/wisp_Idle_0.webp" alt="" class="wisp-frame"></div>
-        <img class="lyr lyr--fore" data-depth="0.5" src="assets/layers/village/fore.webp" alt="">
-        <!-- emplacement vidéo : remplacer ce bloc par <video src="assets/video/…mp4" …> quand la vidéo sera prête -->
-        <div class="window__soon">
-          <span class="player__icon player__icon--off"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          <span class="player__txt">Vidéo du jeu <small>bientôt disponible</small></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="wrap">
-      <p class="label gallery-label">Recherches d'environnements</p>
-    </div>
-    <div class="gallery">
-      <figure class="g"><img src="assets/img/world-forest.jpg" alt="Environnement : forêt nocturne aux champignons lumineux" loading="lazy"></figure>
-      <figure class="g"><img src="assets/img/world-sanctuary.jpg" alt="Environnement : sanctuaire doré aux cascades" loading="lazy"></figure>
-      <figure class="g"><img src="assets/img/world-village.jpg" alt="Environnement : village de falaise sous la lune" loading="lazy"></figure>
-      <figure class="g"><img src="assets/img/world-library.jpg" alt="Environnement : bibliothèque sous un ciel étoilé" loading="lazy"></figure>
-      <figure class="g"><img src="assets/img/world-cave.jpg" alt="Environnement : grotte aux cristaux" loading="lazy"></figure>
-    </div>
-
-    <div class="wrap">
-      <div class="intention" data-fade>
-        <img class="intention__wisp wisp-frame" src="assets/sprites/wisp_Idle_0.webp" alt="Le personnage du jeu, un petit esprit lumineux">
-        <div>
-          <span class="slab"><span>Intention du projet</span></span>
-          <p class="intent">Un jeu de plateforme 2D <em>coloré et vivant</em>, où l’on avance par curiosité, où le mouvement donne envie d’explorer et où le monde se raconte peu à peu.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 04 RÉALISATIONS : MIDNIGHT PROTOCOL ================= -->
-  <section class="works" id="realisations">
-    <div class="wrap">
-      <div class="sec-head sec-head--row">
-        <div>
-          <p class="label">04 — Déjà réalisé</p>
-          <h2 class="display" data-split>Midnight<br>Protocol.</h2>
-        </div>
-        <dl class="factsheet" data-fade>
-          <div><dt>Format</dt><dd>Réalité virtuelle</dd></div>
-          <div><dt>Genre</dt><dd>Duel de bluff et de déduction</dd></div>
-          <div><dt>Adversaire</dt><dd>Le Ferrailleur</dd></div>
-          <div><dt>Moteur</dt><dd>Unity</dd></div>
-          <div><dt>Statut</dt><dd>Réalisé</dd></div>
-        </dl>
-      </div>
-
-      <div class="player" id="player" data-reveal>
-        <video id="trailer" preload="metadata" playsinline poster="assets/img/mp-15.jpg">
-          <source src="assets/video/midnight-protocol-trailer.mp4" type="video/mp4">
-        </video>
-        <button class="player__play" id="playBtn" aria-label="Lire le trailer de Midnight Protocol">
-          <span class="player__icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          <span class="player__txt">Voir le trailer <small>1:19</small></span>
-        </button>
-      </div>
-
-      <div class="works__grid">
         <div data-fade>
-          <p class="works__lead">Dans <em>Midnight Protocol</em>, le joueur fait face au Ferrailleur autour d’une table couverte de reliques irradiées. La règle tient en une échéance : éviter que son horloge n’atteigne minuit. Il faut observer, prendre des risques et décider à qui faire porter le danger.</p>
-          <p class="muted">La VR change ici la façon de jouer : les reliques se prennent réellement en main et se déposent dans un scanner. Les écrans cathodiques réagissent aux décisions, la table passe du vert au rouge. Le joueur ne se contente pas de choisir dans un menu : il manipule les objets et se retrouve face à son adversaire.</p>
+          <p class="muted">Des influences, pas une recette</p>
+          <ul class="inspi">
+            <li>Rain World</li>
+            <li>Hollow Knight</li>
+            <li>Ori</li>
+          </ul>
+          <p class="muted small">Nous aimons les jeux qui ont une vraie personnalité et qui font confiance à la
+            curiosité du joueur. Ces références nous inspirent.</p>
         </div>
-        <div class="stills">
-          <figure data-reveal><img src="assets/img/gp-5.jpg" alt="Midnight Protocol : les reliques sur la table, le Ferrailleur en face" loading="lazy"><figcaption>Les reliques</figcaption></figure>
-          <figure data-reveal><img src="assets/img/gp-235.jpg" alt="Midnight Protocol : la table, l'horloge à 23:59 et le bouton bleu" loading="lazy"><figcaption>À toi de jouer</figcaption></figure>
-          <figure data-reveal><img src="assets/img/gp-210.jpg" alt="Midnight Protocol : une trousse de soin sortie de la caisse" loading="lazy"><figcaption>Objets de récupération</figcaption></figure>
-          <figure data-reveal><img src="assets/img/gp-270.jpg" alt="Midnight Protocol : la table vire au rouge, danger" loading="lazy"><figcaption>Danger</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ================= CHIFFRES ================= -->
+    <section class="stats" id="chiffres">
+      <div class="wrap">
+        <p class="label">En quelques chiffres</p>
+        <div class="stats__grid">
+          <div class="stat"><span class="stat__v" data-count="4">4</span><span class="stat__l">membres dans
+              l'équipe</span></div>
+          <div class="stat"><span class="stat__v" data-count="2026" data-from="2000">2026</span><span
+              class="stat__l">année de création</span></div>
+          <div class="stat"><span class="stat__v stat__v--txt">Vélizy</span><span class="stat__l">lieu
+              d'implantation</span></div>
+          <div class="stat"><span class="stat__v stat__v--txt">2D · 3D · VR</span><span class="stat__l">formats de
+              création</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 ÉQUIPE ================= -->
+    <section class="team" id="equipe">
+      <div class="wrap">
+        <div class="sec-head sec-head--row">
+          <div>
+            <p class="label">02 — L'équipe</p>
+            <h2 class="display" data-split>Quatre regards,<br>une même exigence.</h2>
+          </div>
+          <p class="muted" data-fade>À quatre, nous passons de l’idée au prototype, puis du prototype à l’expérience.
+            Les échanges sont directs : le game design, l’image, le son et le développement avancent ensemble, plutôt
+            que chacun dans son coin.</p>
         </div>
       </div>
 
-      <div class="howto">
-        <p class="label">Comment on joue</p>
-        <ol class="steps">
-          <li class="step" data-fade>
-            <span class="step__n">01</span>
-            <h3>Analyser</h3>
-            <p>Chaque manche, l'écran annonce combien de reliques sont saines et combien sont chargées. Jamais lesquelles.</p>
+      <div class="crew">
+        <article class="mate">
+          <div class="mate__photo"><span class="mate__init">GM</span><span class="mate__todo">Photo à venir</span></div>
+          <div class="mate__info">
+            <span class="slab"><span>Guewenn Mennegaut</span></span>
+            <p>Direction technique &amp; développement</p>
+            <span class="mate__badge">Contact presse</span>
+          </div>
+        </article>
+        <article class="mate">
+          <div class="mate__photo"><span class="mate__init">QM</span><span class="mate__todo">Photo à venir</span></div>
+          <div class="mate__info">
+            <span class="slab"><span>Quentin Moreno</span></span>
+            <p>Direction technique &amp; développement</p>
+          </div>
+        </article>
+        <article class="mate">
+          <div class="mate__photo"><span class="mate__init">DM</span><span class="mate__todo">Photo à venir</span></div>
+          <div class="mate__info">
+            <span class="slab"><span>Dorian Martin</span></span>
+            <p>Production sonore &amp; design UI</p>
+          </div>
+        </article>
+        <article class="mate">
+          <div class="mate__photo"><span class="mate__init">BN</span><span class="mate__todo">Photo à venir</span></div>
+          <div class="mate__info">
+            <span class="slab"><span>Baginda Nasution</span></span>
+            <p>Game design &amp; conception des mécaniques</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="wrap adapt">
+        <div class="adapt__title">
+          <span class="slab slab--xl" data-slab><span>Une équipe</span></span>
+          <span class="slab slab--xl slab--dark" data-slab><span>adaptable</span></span>
+        </div>
+        <div data-fade>
+          <p>Nous ne cherchons pas à refaire le même jeu à chaque projet. Selon l’univers et le lieu de présentation,
+            nous faisons évoluer les outils, les méthodes et la façon de travailler. Un jeu 2D intimiste ne se pense pas
+            comme un duel en VR ou une expérience destinée à être découverte au milieu d’une exposition.</p>
+          <p class="muted">Notre petite équipe nous permet de garder un lien concret entre ce que l’on imagine, ce que
+            l’on fabrique et ce que le public va réellement vivre.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRINCIPES ================= -->
+    <section class="principles torn" id="principes">
+      <div class="wrap">
+        <p class="label">Nos principes</p>
+        <ol class="pr-list">
+          <li class="pr"><span class="pr__n">I</span>
+            <h3 class="pr__t">Identité</h3>
+            <p>Donner à chaque projet sa personnalité, de l’univers graphique au son, sans lui appliquer une identité
+              toute faite.</p>
           </li>
-          <li class="step" data-fade>
-            <span class="step__n">02</span>
-            <h3>Scanner</h3>
-            <p>Le joueur prend une relique (casque, poêle, radio…) et la dépose dans le scanner en carton.</p>
+          <li class="pr"><span class="pr__n">II</span>
+            <h3 class="pr__t">Fluidité</h3>
+            <p>Penser les gestes et les interactions : le jeu doit être agréable à prendre en main et évident à
+              découvrir, même dans un contexte d’exposition.</p>
           </li>
-          <li class="step" data-fade>
-            <span class="step__n">03</span>
-            <h3>Désigner</h3>
-            <p>Bouton bleu : on se vise soi-même. Bouton rouge : on vise le Ferrailleur. Une relique chargée coûte une minute à sa cible.</p>
+          <li class="pr"><span class="pr__n">III</span>
+            <h3 class="pr__t">Curiosité</h3>
+            <p>Passer d’un genre à l’autre, de la 2D à la 3D ou à la VR, et rester curieux des possibilités offertes par
+              chaque format.</p>
           </li>
-          <li class="step" data-fade>
-            <span class="step__n">04</span>
-            <h3>Survivre</h3>
-            <p>Se viser avec une relique saine permet de garder la main. Adrénaline, iode et autres objets de récupération changent la donne.</p>
+          <li class="pr"><span class="pr__n">IV</span>
+            <h3 class="pr__t">Cohérence</h3>
+            <p>Faire en sorte que le jeu, le dispositif de présentation et le lieu racontent la même chose.</p>
           </li>
         </ol>
       </div>
+    </section>
 
-      <!-- autre réalisation : jeu 3D sous Unreal Engine (titre à confirmer) -->
-      <div class="other" id="ruines">
+    <!-- ================= 03 PROJET EN COURS ================= -->
+    <section class="project torn" id="projet">
+      <div class="wrap">
         <div class="sec-head sec-head--row">
           <div>
-            <p class="label">Autre réalisation — 3D</p>
-            <h2 class="display" data-split>Un monde<br>en 3D.</h2>
+            <p class="label">03 — Projet en cours</p>
+            <h2 class="display" data-split>Un nouveau monde<br>en préparation.</h2>
+          </div>
+          <p class="muted" data-fade>Nous développons actuellement un jeu de plateforme en 2D, coloré et vivant, pensé
+            d’abord comme un jeu simple à prendre en main sur PC (Steam). Comme nos autres projets, il est aussi conçu
+            pour pouvoir être adapté facilement à un salon ou une exposition, où chacun peut l’essayer sur place.</p>
+        </div>
+      </div>
+
+      <!-- fenêtre de jeu en parallaxe + lecteur vidéo -->
+      <div class="wrap">
+        <div class="window" id="villageScene" data-player>
+          <img class="lyr" data-depth="0.05" src="assets/layers/village/sky.webp" alt="">
+          <img class="lyr" data-depth="0.2" src="assets/layers/village/cliff.webp"
+            alt="Décor du jeu en préparation : village de falaise sous la lune">
+          <img class="prop prop--dock" data-depth="0.35" src="assets/layers/village/dock.webp" alt="">
+          <img class="prop prop--lantern" data-depth="0.35" src="assets/layers/village/lantern.webp" alt="">
+          <div class="wisp wisp--small" data-depth="0.35"><img src="assets/sprites/wisp_Idle_0.webp" alt=""
+              class="wisp-frame"></div>
+          <img class="lyr lyr--fore" data-depth="0.5" src="assets/layers/village/fore.webp" alt="">
+          <video class="window__video" preload="metadata" playsinline poster="assets/img/world-village.jpg">
+            <source src="assets/video/Fate_of_Flame_trailer_piano_trap_v2.mp4" type="video/mp4">
+          </video>
+          <button class="player__play window__play" type="button" aria-label="Lire le trailer de Fate of Flame">
+            <span class="player__icon"><svg viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg></span>
+            <span class="player__txt">Voir le trailer <small>0:26</small></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <p class="label gallery-label">Recherches d'environnements</p>
+      </div>
+      <div class="gallery">
+        <figure class="g"><img src="assets/img/world-forest.jpg"
+            alt="Environnement : forêt nocturne aux champignons lumineux" loading="lazy"></figure>
+        <figure class="g"><img src="assets/img/world-sanctuary.jpg" alt="Environnement : sanctuaire doré aux cascades"
+            loading="lazy"></figure>
+        <figure class="g"><img src="assets/img/world-village.jpg" alt="Environnement : village de falaise sous la lune"
+            loading="lazy"></figure>
+        <figure class="g"><img src="assets/img/world-library.jpg" alt="Environnement : bibliothèque sous un ciel étoilé"
+            loading="lazy"></figure>
+        <figure class="g"><img src="assets/img/world-cave.jpg" alt="Environnement : grotte aux cristaux" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <div class="intention" data-fade>
+          <img class="intention__wisp wisp-frame" src="assets/sprites/wisp_Idle_0.webp"
+            alt="Le personnage du jeu, un petit esprit lumineux">
+          <div>
+            <span class="slab"><span>Intention du projet</span></span>
+            <p class="intent">Un jeu de plateforme 2D <em>coloré et vivant</em>, où l’on avance par curiosité, où le
+              mouvement donne envie d’explorer et où le monde se raconte peu à peu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 RÉALISATIONS : MIDNIGHT PROTOCOL ================= -->
+    <section class="works" id="realisations">
+      <div class="wrap">
+        <div class="sec-head sec-head--row">
+          <div>
+            <p class="label">04 — Déjà réalisé</p>
+            <h2 class="display" data-split>Midnight<br>Protocol.</h2>
           </div>
           <dl class="factsheet" data-fade>
-            <div><dt>Format</dt><dd>3D, troisième personne</dd></div>
-            <div><dt>Genre</dt><dd>Vagues d'ennemis &amp; exploration</dd></div>
-            <div><dt>Thème</dt><dd>La magie</dd></div>
-            <div><dt>Moteur</dt><dd>Unreal Engine</dd></div>
+            <div>
+              <dt>Format</dt>
+              <dd>Réalité virtuelle</dd>
+            </div>
+            <div>
+              <dt>Genre</dt>
+              <dd>Duel de bluff et de déduction</dd>
+            </div>
+            <div>
+              <dt>Adversaire</dt>
+              <dd>Le Ferrailleur</dd>
+            </div>
+            <div>
+              <dt>Moteur</dt>
+              <dd>Unity</dd>
+            </div>
+            <div>
+              <dt>Statut</dt>
+              <dd>Réalisé</dd>
+            </div>
           </dl>
         </div>
 
-        <div class="player player--soon" data-reveal>
-          <img src="assets/img/ue-1.jpg" alt="" aria-hidden="true">
-          <div class="player__soon">
-            <span class="player__icon player__icon--off"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="player__txt">Vidéo de gameplay <small>bientôt disponible</small></span>
-          </div>
+        <div class="player" id="player" data-player data-reveal>
+          <video id="trailer" preload="metadata" playsinline poster="assets/img/mp-15.jpg">
+            <source src="assets/video/midnight-protocol-trailer.mp4" type="video/mp4">
+          </video>
+          <button class="player__play" id="playBtn" type="button" aria-label="Lire le trailer de Midnight Protocol">
+            <span class="player__icon"><svg viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg></span>
+            <span class="player__txt">Voir le trailer <small>1:19</small></span>
+          </button>
         </div>
 
         <div class="works__grid">
           <div data-fade>
-            <p class="works__lead">Ce projet 3D nous a permis de travailler un autre registre : une grotte inondée, des colonnes en ruine, des chaînes suspendues et une lumière qui traverse les failles du décor.</p>
-            <p class="muted">Réalisé sous Unreal Engine, ce jeu associe exploration et affrontement de vagues d’ennemis, dans un univers où la magie occupe une place centrale. Nous y avons exploré le contraste entre l’action et l’atmosphère : reflets sur l’eau, rayons de lumière et matières de la grotte.</p>
+            <p class="works__lead">Dans <em>Midnight Protocol</em>, le joueur fait face au Ferrailleur autour d’une
+              table couverte de reliques irradiées. La règle tient en une échéance : éviter que son horloge n’atteigne
+              minuit. Il faut observer, prendre des risques et décider à qui faire porter le danger.</p>
+            <p class="muted">La VR change ici la façon de jouer : les reliques se prennent réellement en main et se
+              déposent dans un scanner. Les écrans cathodiques réagissent aux décisions, la table passe du vert au
+              rouge. Le joueur ne se contente pas de choisir dans un menu : il manipule les objets et se retrouve face à
+              son adversaire.</p>
           </div>
           <div class="stills">
-            <figure data-reveal><img src="assets/img/ue-1.jpg" alt="Une héroïne en armure avance dans une grotte inondée traversée de rayons de lumière" loading="lazy"><figcaption>La grotte</figcaption></figure>
-            <figure data-reveal><img src="assets/img/ue-3.jpg" alt="Un autel orné de rubans rouges, suspendu par des chaînes au fond de la grotte" loading="lazy"><figcaption>L'autel</figcaption></figure>
-            <figure data-reveal><img src="assets/img/ue-2.jpg" alt="Le personnage dans l'éditeur d'Unreal Engine, sur un sol de test" loading="lazy"><figcaption>Dans l'éditeur</figcaption></figure>
+            <figure data-reveal><img src="assets/img/gp-5.jpg"
+                alt="Midnight Protocol : les reliques sur la table, le Ferrailleur en face" loading="lazy">
+              <figcaption>Les reliques</figcaption>
+            </figure>
+            <figure data-reveal><img src="assets/img/gp-235.jpg"
+                alt="Midnight Protocol : la table, l'horloge à 23:59 et le bouton bleu" loading="lazy">
+              <figcaption>À toi de jouer</figcaption>
+            </figure>
+            <figure data-reveal><img src="assets/img/gp-210.jpg"
+                alt="Midnight Protocol : une trousse de soin sortie de la caisse" loading="lazy">
+              <figcaption>Objets de récupération</figcaption>
+            </figure>
+            <figure data-reveal><img src="assets/img/gp-270.jpg"
+                alt="Midnight Protocol : la table vire au rouge, danger" loading="lazy">
+              <figcaption>Danger</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="howto">
+          <p class="label">Comment on joue</p>
+          <ol class="steps">
+            <li class="step" data-fade>
+              <span class="step__n">01</span>
+              <h3>Analyser</h3>
+              <p>Chaque manche, l'écran annonce combien de reliques sont saines et combien sont chargées. Jamais
+                lesquelles.</p>
+            </li>
+            <li class="step" data-fade>
+              <span class="step__n">02</span>
+              <h3>Scanner</h3>
+              <p>Le joueur prend une relique (casque, poêle, radio…) et la dépose dans le scanner en carton.</p>
+            </li>
+            <li class="step" data-fade>
+              <span class="step__n">03</span>
+              <h3>Désigner</h3>
+              <p>Bouton bleu : on se vise soi-même. Bouton rouge : on vise le Ferrailleur. Une relique chargée coûte une
+                minute à sa cible.</p>
+            </li>
+            <li class="step" data-fade>
+              <span class="step__n">04</span>
+              <h3>Survivre</h3>
+              <p>Se viser avec une relique saine permet de garder la main. Adrénaline, iode et autres objets de
+                récupération changent la donne.</p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- autre réalisation : jeu 3D sous Unreal Engine (titre à confirmer) -->
+        <div class="other" id="ruines">
+          <div class="sec-head sec-head--row">
+            <div>
+              <p class="label">Autre réalisation — 3D</p>
+              <h2 class="display" data-split>Un monde<br>en 3D.</h2>
+            </div>
+            <dl class="factsheet" data-fade>
+              <div>
+                <dt>Format</dt>
+                <dd>3D, troisième personne</dd>
+              </div>
+              <div>
+                <dt>Genre</dt>
+                <dd>Vagues d'ennemis &amp; exploration</dd>
+              </div>
+              <div>
+                <dt>Thème</dt>
+                <dd>La magie</dd>
+              </div>
+              <div>
+                <dt>Moteur</dt>
+                <dd>Unreal Engine</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="player player--blue" data-player data-reveal>
+            <video preload="metadata" playsinline poster="assets/img/ue-1.jpg">
+              <source src="assets/video/Fragments_du_Reel_trailer_grotte_v2.mp4" type="video/mp4">
+            </video>
+            <button class="player__play" type="button" aria-label="Lire le trailer de Fragments du Réel">
+              <span class="player__icon"><svg viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg></span>
+              <span class="player__txt">Voir le trailer <small>0:24</small></span>
+            </button>
+          </div>
+
+          <div class="works__grid">
+            <div data-fade>
+              <p class="works__lead">Ce projet 3D nous a permis de travailler un autre registre : une grotte inondée,
+                des colonnes en ruine, des chaînes suspendues et une lumière qui traverse les failles du décor.</p>
+              <p class="muted">Réalisé sous Unreal Engine, ce jeu associe exploration et affrontement de vagues
+                d’ennemis, dans un univers où la magie occupe une place centrale. Nous y avons exploré le contraste
+                entre l’action et l’atmosphère : reflets sur l’eau, rayons de lumière et matières de la grotte.</p>
+            </div>
+            <div class="stills">
+              <figure data-reveal><img src="assets/img/ue-1.jpg"
+                  alt="Une héroïne en armure avance dans une grotte inondée traversée de rayons de lumière"
+                  loading="lazy">
+                <figcaption>La grotte</figcaption>
+              </figure>
+              <figure data-reveal><img src="assets/img/ue-3.jpg"
+                  alt="Un autel orné de rubans rouges, suspendu par des chaînes au fond de la grotte" loading="lazy">
+                <figcaption>L'autel</figcaption>
+              </figure>
+              <figure data-reveal><img src="assets/img/ue-2.jpg"
+                  alt="Le personnage dans l'éditeur d'Unreal Engine, sur un sol de test" loading="lazy">
+                <figcaption>Dans l'éditeur</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= ÉCHELLES ================= -->
-  <section class="scales" id="echelles">
-    <div class="wrap">
-      <div class="sec-head sec-head--row">
-        <div>
-          <p class="label">Une capacité à changer d'échelle</p>
-          <h2 class="display" data-split>Du pixel à<br>l'immersion.</h2>
+    <!-- ================= ÉCHELLES ================= -->
+    <section class="scales" id="echelles">
+      <div class="wrap">
+        <div class="sec-head sec-head--row">
+          <div>
+            <p class="label">Une capacité à changer d'échelle</p>
+            <h2 class="display" data-split>Du pixel à<br>l'immersion.</h2>
+          </div>
+          <p class="muted" data-fade>Nous ne choisissons pas un format par habitude. Nous partons de l’expérience
+            recherchée : un jeu 2D peut devenir une proposition à découvrir sur une borne, un univers 3D peut prendre
+            place dans une installation, la VR peut placer le visiteur au cœur d’un face-à-face. Le dispositif se
+            dessine avec le projet.</p>
         </div>
-        <p class="muted" data-fade>Nous ne choisissons pas un format par habitude. Nous partons de l’expérience recherchée : un jeu 2D peut devenir une proposition à découvrir sur une borne, un univers 3D peut prendre place dans une installation, la VR peut placer le visiteur au cœur d’un face-à-face. Le dispositif se dessine avec le projet.</p>
+        <div class="scales__grid">
+          <div class="scale" data-fade>
+            <figure class="scale__img"><img src="assets/img/world-forest.jpg"
+                alt="Décor 2D du projet en cours : forêt aux champignons lumineux" loading="lazy"></figure>
+            <h3>2D</h3>
+            <p>Des jeux en deux dimensions où le mouvement, le rythme et la composition de l’image guident
+              l’exploration.</p>
+          </div>
+          <div class="scale" data-fade>
+            <figure class="scale__img"><img src="assets/img/ue-3.jpg"
+                alt="Jeu 3D du studio sous Unreal Engine : l’autel au fond de la grotte" loading="lazy"></figure>
+            <h3>3D</h3>
+            <p>Des espaces à parcourir et à habiter, comme <a href="#ruines" class="ul">notre projet sous Unreal
+                Engine</a>.</p>
+          </div>
+          <div class="scale" data-fade>
+            <figure class="scale__img"><img src="assets/img/gp-174.jpg"
+                alt="Midnight Protocol vu dans le casque : la table vire au vert, le joueur garde la main"
+                loading="lazy"></figure>
+            <h3>VR</h3>
+            <p>Des interactions qui mobilisent le corps et la présence du joueur, comme <a href="#realisations"
+                class="ul">Midnight Protocol</a>, développé sous Unity.</p>
+          </div>
+        </div>
       </div>
-      <div class="scales__grid">
-        <div class="scale" data-fade><figure class="scale__img"><img src="assets/img/world-forest.jpg" alt="Décor 2D du projet en cours : forêt aux champignons lumineux" loading="lazy"></figure><h3>2D</h3><p>Des jeux en deux dimensions où le mouvement, le rythme et la composition de l’image guident l’exploration.</p></div>
-        <div class="scale" data-fade><figure class="scale__img"><img src="assets/img/ue-3.jpg" alt="Jeu 3D du studio sous Unreal Engine : l’autel au fond de la grotte" loading="lazy"></figure><h3>3D</h3><p>Des espaces à parcourir et à habiter, comme <a href="#ruines" class="ul">notre projet sous Unreal Engine</a>.</p></div>
-        <div class="scale" data-fade><figure class="scale__img"><img src="assets/img/gp-174.jpg" alt="Midnight Protocol vu dans le casque : la table vire au vert, le joueur garde la main" loading="lazy"></figure><h3>VR</h3><p>Des interactions qui mobilisent le corps et la présence du joueur, comme <a href="#realisations" class="ul">Midnight Protocol</a>, développé sous Unity.</p></div>
+    </section>
+
+    <!-- ================= 05 SAVOIR-FAIRE ================= -->
+    <section class="skills" id="savoir-faire">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="label">05 — Savoir-faire</p>
+          <h2 class="display" data-split>De l'idée à<br>l'expérience jouable.</h2>
+          <p class="muted sec-head__p" data-fade>Nous gardons les principales étapes de création au sein du studio. Cela
+            nous permet de faire des choix cohérents et de penser très tôt à la manière dont le public va découvrir le
+            jeu.</p>
+        </div>
+        <ul class="list">
+          <li class="row row--static"><span class="row__n">01</span><span class="row__t">Conception</span><span
+              class="row__d">Trouver le principe du jeu, définir les règles et imaginer ce que le joueur va faire et
+              ressentir.</span></li>
+          <li class="row row--static"><span class="row__n">02</span><span class="row__t">Direction
+              artistique</span><span class="row__d">Construire l’identité visuelle du projet : références, couleurs,
+              décors, atmosphères et direction artistique.</span></li>
+          <li class="row row--static"><span class="row__n">03</span><span class="row__t">Création graphique</span><span
+              class="row__d">Créer les personnages, objets et environnements qui donnent corps à l’univers.</span></li>
+          <li class="row row--static"><span class="row__n">04</span><span class="row__t">Développement</span><span
+              class="row__d">Donner vie aux idées : programmer les interactions, les mécaniques et les systèmes de
+              jeu.</span></li>
+          <li class="row row--static"><span class="row__n">05</span><span class="row__t">Adaptation aux
+              formats</span><span class="row__d">Préparer le jeu pour une sortie classique sur PC et plateformes comme
+              Steam, ou l’adapter à un contexte d’exposition : borne, casque VR ou installation dans un salon.</span></li>
+        </ul>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= 05 SAVOIR-FAIRE ================= -->
-  <section class="skills" id="savoir-faire">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="label">05 — Savoir-faire</p>
-        <h2 class="display" data-split>De l'idée à<br>l'expérience jouable.</h2>
-        <p class="muted sec-head__p" data-fade>Nous gardons les principales étapes de création au sein du studio. Cela nous permet de faire des choix cohérents et de penser très tôt à la manière dont le public va découvrir le jeu.</p>
+    <!-- ================= CONTACT ================= -->
+    <section class="contact torn" id="contact">
+      <div class="wrap contact__grid">
+        <div>
+          <p class="label">Contact presse</p>
+          <h2 class="display" data-split>Parlons de<br>votre prochain<br>monde.</h2>
+          <a href="mailto:gmennegaut@cs.go" class="btn">Écrire au studio</a>
+        </div>
+        <dl class="contact__info" data-fade>
+          <div>
+            <dt>Studio</dt>
+            <dd>Lumen Studio — Vélizy, France</dd>
+          </div>
+          <div>
+            <dt>Contact presse</dt>
+            <dd>Guewenn Mennegaut</dd>
+          </div>
+          <div>
+            <dt>E-mail</dt>
+            <dd><a href="mailto:gmennegaut@cs.go" class="ul">gmennegaut@cs.go</a></dd>
+          </div>
+          <div>
+            <dt>Téléphone</dt>
+            <dd><a href="tel:+33600020202" class="ul">06 00 02 02 02</a></dd>
+          </div>
+          <div>
+            <dt>Site web</dt>
+            <dd><a href="https://lumen-studio-dp.vercel.app/" target="_blank" rel="noopener"
+                class="ul">lumen-studio-dp.vercel.app</a></dd>
+          </div>
+        </dl>
       </div>
-      <ul class="list">
-        <li class="row row--static"><span class="row__n">01</span><span class="row__t">Conception</span><span class="row__d">Trouver le principe du jeu, définir les règles et imaginer ce que le joueur va faire et ressentir.</span></li>
-        <li class="row row--static"><span class="row__n">02</span><span class="row__t">Direction artistique</span><span class="row__d">Construire l’identité visuelle du projet : références, couleurs, décors, atmosphères et direction artistique.</span></li>
-        <li class="row row--static"><span class="row__n">03</span><span class="row__t">Création graphique</span><span class="row__d">Créer les personnages, objets et environnements qui donnent corps à l’univers.</span></li>
-        <li class="row row--static"><span class="row__n">04</span><span class="row__t">Développement</span><span class="row__d">Donner vie aux idées : programmer les interactions, les mécaniques et les systèmes de jeu.</span></li>
-        <li class="row row--static"><span class="row__n">05</span><span class="row__t">Adaptation aux formats</span><span class="row__d">Adapter le jeu à son support, mais aussi à son contexte de présentation : écran, casque ou dispositif installé dans un espace.</span></li>
-      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer__fore" src="assets/layers/forest/Layer6_Foreground.webp" alt="" aria-hidden="true">
+    <div class="wrap footer__bar">
+      <span>Dossier de presse — Édition 2026</span>
+      <a href="bibliographie.html" class="ul">Bibliographie</a>
+      <a href="#top" class="ul">Retour en haut ↑</a>
     </div>
-  </section>
+  </footer>
 
-  <!-- ================= CE QUI DISTINGUE LE STUDIO ================= -->
-  <section class="partners" id="distinction">
-    <div class="wrap distinct">
-      <p class="label">Ce qui distingue le studio</p>
-      <p class="distinct__big" data-fade>Notre différence tient à ce lien entre jeu vidéo et exposition. Nous ne faisons pas seulement un jeu destiné à être posé sur une étagère ou lancé chez soi : nous réfléchissons aussi à la rencontre avec le public, à la scénographie et à la place du jeu dans un espace.</p>
-      <p class="muted distinct__sub" data-fade>Nous aimons changer de terrain : genre, esthétique, technologie et manière de jouer peuvent varier d’un projet à l’autre. Ce qui reste, c’est l’envie de créer une expérience qui fonctionne autant manette ou casque en main que dans le lieu qui l’accueille.</p>
-    </div>
-  </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section class="contact torn" id="contact">
-    <div class="wrap contact__grid">
-      <div>
-        <p class="label">Contact presse</p>
-        <h2 class="display" data-split>Parlons de<br>votre prochain<br>monde.</h2>
-        <a href="mailto:gmennegaut@cs.go" class="btn">Écrire au studio</a>
-      </div>
-      <dl class="contact__info" data-fade>
-        <div><dt>Studio</dt><dd>Lumen Studio — Vélizy, France</dd></div>
-        <div><dt>Contact presse</dt><dd>Guewenn Mennegaut</dd></div>
-        <div><dt>E-mail</dt><dd><a href="mailto:gmennegaut@cs.go" class="ul">gmennegaut@cs.go</a></dd></div>
-        <div><dt>Téléphone</dt><dd><a href="tel:+33600020202" class="ul">06 00 02 02 02</a></dd></div>
-        <div><dt>Site web / réseaux</dt><dd><a href="https://guewenn.mennegaut.mmi-velizy.fr/portfolio/" target="_blank" rel="noopener" class="ul">guewenn.mennegaut.mmi-velizy.fr/portfolio</a></dd></div>
-      </dl>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <img class="footer__fore" src="assets/layers/forest/Layer6_Foreground.webp" alt="" aria-hidden="true">
-  <div class="wrap footer__bar">
-    <span>Dossier de presse — Édition 2026</span>
-    <a href="bibliographie.html" class="ul">Bibliographie</a>
-    <a href="#top" class="ul">Retour en haut ↑</a>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
-<script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
