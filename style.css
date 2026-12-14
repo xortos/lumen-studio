@@ -269,11 +269,14 @@ a.row:hover .row__a { transform: rotate(-45deg); color: var(--gold); }
 /* ---------- savoir-faire ---------- */
 .skills { background: var(--ink-2); padding: clamp(7rem, 12vw, 10rem) 0; }
 
-/* ---------- ce qui distingue le studio ---------- */
-.partners { background: var(--ink-2); padding: 0 0 clamp(7rem, 12vw, 10rem); }
-.distinct { margin-top: clamp(6rem, 11vw, 9rem); }
-.distinct__big { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 4.2vw, 4rem); line-height: 1; max-width: 24ch; }
-.distinct__sub { max-width: 56ch; margin-top: 2rem; margin-left: auto; }
+/* ---------- en bref : devise, points forts & partenaires ---------- */
+.partners { background: var(--ink-2); padding: 0 0 clamp(5rem, 9vw, 7rem); }
+.brief { padding-top: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--line); }
+.brief__devise { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(1.4rem, 2.6vw, 2.2rem); line-height: 1.25; color: var(--paper); max-width: 44ch; }
+.brief__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.brief h3 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.6rem, 2.5vw, 2.2rem); line-height: 1; margin-bottom: .9rem; color: var(--gold); }
+.brief ul { list-style: none; display: grid; gap: .7rem; color: var(--muted); font-size: .95rem; }
+.brief li strong { color: var(--paper); font-weight: 600; }
 
 /* ---------- contact ---------- */
 .contact { background: var(--gold); color: var(--ink); padding: clamp(7rem, 11vw, 9rem) 0; }
@@ -317,7 +320,7 @@ a.row:hover .row__a { transform: rotate(-45deg); color: var(--gold); }
   .burger { display: block; z-index: 2; }
 }
 @media (max-width: 860px) {
-  .sec-head--row, .pres__grid, .approach, .adapt, .contact__grid, .works__grid { grid-template-columns: 1fr; }
+  .sec-head--row, .pres__grid, .approach, .adapt, .contact__grid, .works__grid, .brief__grid { grid-template-columns: 1fr; }
   .pres__media { height: 440px; }
   .row, .row--static { grid-template-columns: 50px 1fr; gap: .4rem 1rem; }
   .row__d { grid-column: 2; }
